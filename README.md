@@ -62,7 +62,7 @@ The experiments involving LLMs evaluate the following open models:
   Inter-run consistency analysis of the LLM classifications.
 
 - **09_prompt_equivalence_analysis.py**
-  Analysis on the effect of including the fourth propaganda category (Appeal to Authority) in the prompt.
+  Analysis on the effect of removing the fourth propaganda category (Appeal to Authority) in the prompt.
 
 
 ## Additional notes
